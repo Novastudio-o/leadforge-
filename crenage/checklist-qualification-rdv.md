@@ -1,8 +1,8 @@
-# Checklist « RDV qualifié » — camp Sparkana
+# Checklist « RDV qualifié » — camp Crénage
 
 Un RDV n'est compté comme **qualifié** que si **tous** les critères ci-dessous sont vérifiés.
-Critère non respecté = RDV non compté, avec le motif noté dans le tracker (jamais de litige
-« subjectif » : le motif est toujours documenté).
+Critère non respecté = RDV non compté, avec le motif noté dans `suivi_crenage_2027.csv`
+(jamais de litige « subjectif » : le motif est toujours documenté).
 
 ## Les 4 critères cumulatifs
 
@@ -24,7 +24,7 @@ Critère non respecté = RDV non compté, avec le motif noté dans le tracker (j
 
 ## Comptage de la livraison
 
-- **Objectif : 5 RDV qualifiés** dans le délai du camp.
+- **Objectif : 5 RDV qualifiés** dans le délai du camp Crénage.
 - Seuls les RDV avec les 4 critères + traçabilité complète comptent dans les 5.
 - Tout RDV obtenu mais non qualifié est suivi séparément (statut `rdv_obtenu`, motif rempli) :
   il alimente l'amélioration du processus, pas la contestation.
